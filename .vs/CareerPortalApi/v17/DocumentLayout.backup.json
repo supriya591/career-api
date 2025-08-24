@@ -1,0 +1,345 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CareerPortalApi\\CareerPortalApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\controllers\\careerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\controllers\\careerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\models\\applicantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\models\\applicantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\controllers\\experiencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\controllers\\experiencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\controllers\\applicantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\controllers\\applicantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\dtos\\applicantcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\dtos\\applicantcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\models\\applicant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\models\\applicant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\models\\questionnaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\models\\questionnaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\controllers\\questionnairecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\controllers\\questionnairecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\repositories\\questionnairerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\repositories\\questionnairerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\models\\iapplicantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\models\\iapplicantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\models\\career.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\models\\career.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\repositories\\careerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\repositories\\careerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\repositories\\icareerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\repositories\\icareerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\dtos\\careercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\dtos\\careercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\models\\countrycode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\models\\countrycode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\controllers\\countrycodescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\controllers\\countrycodescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\repositories\\countrycoderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\repositories\\countrycoderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|d:\\careerportalapi\\careerportalapi\\careerportalapi\\repositories\\icountrycoderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB12C85B-7063-4DCF-959F-4F1D1C876032}|CareerPortalApi\\CareerPortalApi.csproj|solutionrelative:careerportalapi\\repositories\\icountrycoderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QuestionnaireRepository.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Repositories\\QuestionnaireRepository.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Repositories\\QuestionnaireRepository.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Repositories\\QuestionnaireRepository.cs",
+              "RelativeToolTip": "CareerPortalApi\\Repositories\\QuestionnaireRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T11:47:00.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Questionnaire.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Models\\Questionnaire.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Models\\Questionnaire.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Models\\Questionnaire.cs",
+              "RelativeToolTip": "CareerPortalApi\\Models\\Questionnaire.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T09:59:33.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Program.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Program.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Program.cs",
+              "RelativeToolTip": "CareerPortalApi\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T08:17:43.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Applicant.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Models\\Applicant.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Models\\Applicant.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Models\\Applicant.cs",
+              "RelativeToolTip": "CareerPortalApi\\Models\\Applicant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T08:57:51.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicantCreateDto.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\DTOs\\ApplicantCreateDto.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\DTOs\\ApplicantCreateDto.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\DTOs\\ApplicantCreateDto.cs",
+              "RelativeToolTip": "CareerPortalApi\\DTOs\\ApplicantCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T09:00:25.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Repositories\\BaseRepository.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "CareerPortalApi\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T12:27:05.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CareersController.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Controllers\\CareersController.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Controllers\\CareersController.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Controllers\\CareersController.cs",
+              "RelativeToolTip": "CareerPortalApi\\Controllers\\CareersController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T06:53:06.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicantRepository.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Models\\ApplicantRepository.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Models\\ApplicantRepository.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Models\\ApplicantRepository.cs",
+              "RelativeToolTip": "CareerPortalApi\\Models\\ApplicantRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T09:06:23.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExperienceController.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Controllers\\ExperienceController.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Controllers\\ExperienceController.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Controllers\\ExperienceController.cs",
+              "RelativeToolTip": "CareerPortalApi\\Controllers\\ExperienceController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAIAwwDQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:23:19.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicantsController.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Controllers\\ApplicantsController.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Controllers\\ApplicantsController.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Controllers\\ApplicantsController.cs",
+              "RelativeToolTip": "CareerPortalApi\\Controllers\\ApplicantsController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAACwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T09:12:13.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "QuestionnaireController.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Controllers\\QuestionnaireController.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Controllers\\QuestionnaireController.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Controllers\\QuestionnaireController.cs",
+              "RelativeToolTip": "CareerPortalApi\\Controllers\\QuestionnaireController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAtwCgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T11:47:00.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICareerRepository.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Repositories\\ICareerRepository.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Repositories\\ICareerRepository.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Repositories\\ICareerRepository.cs",
+              "RelativeToolTip": "CareerPortalApi\\Repositories\\ICareerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T06:47:04.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CareerCreateDto.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\DTOs\\CareerCreateDto.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\DTOs\\CareerCreateDto.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\DTOs\\CareerCreateDto.cs",
+              "RelativeToolTip": "CareerPortalApi\\DTOs\\CareerCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T06:44:18.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IApplicantRepository.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Models\\IApplicantRepository.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Models\\IApplicantRepository.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Models\\IApplicantRepository.cs",
+              "RelativeToolTip": "CareerPortalApi\\Models\\IApplicantRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T09:04:35.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CareerRepository.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Repositories\\CareerRepository.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Repositories\\CareerRepository.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Repositories\\CareerRepository.cs",
+              "RelativeToolTip": "CareerPortalApi\\Repositories\\CareerRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAApwBQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T06:49:04.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CountryCodeRepository.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Repositories\\CountryCodeRepository.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Repositories\\CountryCodeRepository.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Repositories\\CountryCodeRepository.cs",
+              "RelativeToolTip": "CareerPortalApi\\Repositories\\CountryCodeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T12:15:03.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Career.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Models\\Career.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Models\\Career.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Models\\Career.cs",
+              "RelativeToolTip": "CareerPortalApi\\Models\\Career.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAhwCUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T06:37:38.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CountryCode.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Models\\CountryCode.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Models\\CountryCode.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Models\\CountryCode.cs",
+              "RelativeToolTip": "CareerPortalApi\\Models\\CountryCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T11:59:08.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ICountryCodeRepository.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Repositories\\ICountryCodeRepository.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Repositories\\ICountryCodeRepository.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Repositories\\ICountryCodeRepository.cs",
+              "RelativeToolTip": "CareerPortalApi\\Repositories\\ICountryCodeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T11:58:19.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CountryCodesController.cs",
+              "DocumentMoniker": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Controllers\\CountryCodesController.cs",
+              "RelativeDocumentMoniker": "CareerPortalApi\\Controllers\\CountryCodesController.cs",
+              "ToolTip": "D:\\CareerPortalApi\\CareerPortalApi\\CareerPortalApi\\Controllers\\CountryCodesController.cs",
+              "RelativeToolTip": "CareerPortalApi\\Controllers\\CountryCodesController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAtwCcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T11:56:58.907Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
